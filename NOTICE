@@ -1,0 +1,7 @@
+CiteWeave RAG
+Copyright 2026 Harvey
+
+This project is a clean, open-source template distilled from a local research
+RAG workflow. It intentionally excludes private PDFs, API keys, Zotero data,
+full proprietary embeddings, and copyrighted paper text.
+

@@ -1,0 +1,27 @@
+{
+  "embedding_id": "44444444-4444-4444-8444-444444444444",
+  "chunk_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+  "provider": "zhipu",
+  "model": "embedding-3",
+  "dimensions": 2048,
+  "note": "Synthetic preview only. This file does not contain a real proprietary embedding or copyrighted text-derived vector.",
+  "vector_preview_first_16": [
+    0.0121,
+    -0.0042,
+    0.0314,
+    0.0088,
+    -0.0197,
+    0.0225,
+    0.0041,
+    -0.0103,
+    0.0176,
+    -0.0065,
+    0.0029,
+    0.0148,
+    -0.0211,
+    0.0093,
+    0.0056,
+    -0.0154
+  ]
+}
+

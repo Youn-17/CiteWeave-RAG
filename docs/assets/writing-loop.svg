@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-labelledby="title desc">
+  <title id="title">LLM writing loop</title>
+  <desc id="desc">Evidence pack, LLM drafting, alignment audit, repair queue, and manuscript insertion.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-opacity=".14"/></filter>
+    <style>
+      .title{font:800 32px Inter,Segoe UI,Arial,sans-serif;fill:#0f172a}
+      .sub{font:500 15px Inter,Segoe UI,Arial,sans-serif;fill:#475569}
+      .node{filter:url(#shadow);stroke-width:1.2}
+      .head{font:800 18px Inter,Segoe UI,Arial,sans-serif;fill:#0f172a}
+      .body{font:500 13px Inter,Segoe UI,Arial,sans-serif;fill:#475569}
+      .arrow{stroke:#334155;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+      .repair{stroke:#f97316;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-dasharray:8 8}
+    </style>
+  </defs>
+  <rect width="1080" height="620" fill="#f8fafc"/>
+  <text x="54" y="62" class="title">Codex / Claude Writing Loop</text>
+  <text x="56" y="90" class="sub">The LLM writes from evidence packs, then every important claim is audited before manuscript use.</text>
+
+  <rect x="72" y="150" width="210" height="106" rx="22" fill="#e0f2fe" stroke="#7dd3fc" class="node"/>
+  <text x="110" y="184" class="head">Evidence Pack</text>
+  <text x="104" y="210" class="body">claim_id, page, quote</text>
+  <text x="104" y="232" class="body">provenance, graph signals</text>
+
+  <rect x="432" y="120" width="216" height="116" rx="22" fill="#ede9fe" stroke="#c4b5fd" class="node"/>
+  <text x="484" y="156" class="head">LLM Review</text>
+  <text x="470" y="182" class="body">keep / revise / split</text>
+  <text x="470" y="204" class="body">discard / human review</text>
+
+  <rect x="794" y="150" width="210" height="106" rx="22" fill="#dcfce7" stroke="#86efac" class="node"/>
+  <text x="832" y="184" class="head">Draft Paragraph</text>
+  <text x="826" y="210" class="body">literature review</text>
+  <text x="826" y="232" class="body">or discussion section</text>
+
+  <rect x="794" y="374" width="210" height="106" rx="22" fill="#fee2e2" stroke="#fca5a5" class="node"/>
+  <text x="830" y="408" class="head">Alignment Audit</text>
+  <text x="826" y="434" class="body">does the source support</text>
+  <text x="826" y="456" class="body">the drafted claim?</text>
+
+  <rect x="432" y="404" width="216" height="116" rx="22" fill="#ffedd5" stroke="#fdba74" class="node"/>
+  <text x="480" y="440" class="head">Repair Queue</text>
+  <text x="470" y="466" class="body">weak match, overclaim,</text>
+  <text x="470" y="488" class="body">missing citation, unclear source</text>
+
+  <rect x="72" y="374" width="210" height="106" rx="22" fill="#f0fdf4" stroke="#bbf7d0" class="node"/>
+  <text x="108" y="408" class="head">Manuscript</text>
+  <text x="104" y="434" class="body">only accepted evidence</text>
+  <text x="104" y="456" class="body">enters the final draft</text>
+
+  <path d="M282 203 C340 170 374 166 432 178" class="arrow"/>
+  <path d="M648 178 C704 168 738 176 794 203" class="arrow"/>
+  <path d="M899 256 V374" class="arrow"/>
+  <path d="M794 428 C735 444 704 456 648 462" class="repair"/>
+  <path d="M432 462 C352 462 330 435 282 427" class="repair"/>
+  <path d="M540 404 C522 326 472 276 282 221" class="repair"/>
+  <text x="394" y="568" class="body">Repair never happens inside hidden model memory; it returns to stored evidence, provenance, and review records.</text>
+</svg>
+

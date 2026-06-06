@@ -1,0 +1,3 @@
+{"paper_id":"lewis2020_rag","chunk_id":"lewis2020_rag_intro_synthetic_locator","provider":"zhipu","model":"embedding-3","dimensions":2048,"vector_file":"lewis2020_rag_intro_preview.json","text_policy":"metadata and preview only; not a full vector dump","source_url":"https://arxiv.org/abs/2005.11401"}
+{"paper_id":"fan2024_rag_meets_llms","chunk_id":"fan2024_rag_meets_llms_abstract_synthetic_locator","provider":"zhipu","model":"embedding-3","dimensions":2048,"vector_file":"fan2024_rag_meets_llms_preview.json","text_policy":"metadata and preview only; not a full vector dump","source_url":"https://arxiv.org/abs/2405.06211"}
+

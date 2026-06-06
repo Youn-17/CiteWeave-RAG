@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "citeweave-rag"
+version = "0.1.0"
+description = "Citation-grounded academic RAG with claim cards, provenance, knowledge graph signals, and LLM-assisted writing review."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "Harvey" }]
+keywords = ["rag", "academic-writing", "citation", "provenance", "literature-review"]
+dependencies = [
+  "psycopg[binary]>=3.1",
+  "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+citeweave = "citeweave.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
