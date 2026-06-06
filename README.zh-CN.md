@@ -75,7 +75,7 @@ PDF / Zotero / 文献元数据
 ## 安装
 
 ```bash
-git clone https://github.com/your-org/CiteWeave-RAG.git
+git clone https://github.com/Youn-17/CiteWeave-RAG.git
 cd CiteWeave-RAG
 python -m venv .venv
 source .venv/bin/activate

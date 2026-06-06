@@ -73,7 +73,7 @@ For real public papers, see `examples/real_papers/`. It contains a manifest and 
 ## Installation
 
 ```bash
-git clone https://github.com/your-org/CiteWeave-RAG.git
+git clone https://github.com/Youn-17/CiteWeave-RAG.git
 cd CiteWeave-RAG
 python -m venv .venv
 source .venv/bin/activate

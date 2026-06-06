@@ -12,7 +12,7 @@ from .config import Settings
 from .models import LLMReviewOutput, LLMReviewTask
 
 
-NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/your-org/CiteWeave-RAG")
+NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/Youn-17/CiteWeave-RAG")
 PROMPT_VERSION = "citeweave_claim_review_v1"
 SYSTEM_INSTRUCTION = (
     "Review citation-grounded claim cards for an academic RAG system. Use only the "
